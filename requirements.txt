@@ -1,0 +1,11 @@
+# from_scratch.py needs no third-party deps (uses curl for the API).
+# The two framework scripts need these:
+
+# DSPy: declarative LLM programs, MIPROv2 optimizer
+dspy>=2.5
+
+# TextGrad: textual-gradient descent for prompts
+textgrad>=0.1.5
+
+# Used by with_textgrad.py for the honest evaluator independent of TextGrad's loss
+anthropic>=0.40
