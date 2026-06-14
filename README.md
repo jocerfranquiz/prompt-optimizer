@@ -127,7 +127,7 @@ string should work.
 ```
 prompt-optimizer/
 ├── README.md             ← you are here
-├── LICENSE               ← MIT
+├── LICENSE               ← GPL-3.0
 ├── requirements.txt
 ├── .gitignore
 ├── examples.py           ← shared support-ticket dataset
@@ -145,11 +145,11 @@ prompt-optimizer/
 
 ## License
 
-MIT. See LICENSE.
+GPL-3.0. See LICENSE.
 
 ## Author
 
 **Jocer Franquiz** · [linkedin.com/in/jocerfranquiz/](https://www.linkedin.com/in/jocerfranquiz/)
 
 If you run this on a real task, I'd love to hear what lift you got. Open an
-issue or send me a message on LinkedIn.
+issue or send me a message on LinkedIn or Twitter/X
